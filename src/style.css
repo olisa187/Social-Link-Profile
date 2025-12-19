@@ -61,14 +61,21 @@ main {
 }
 
 .card {
-  max-width: 24em;
+  min-width: 20.4375em;
   background-color: var(--gray-800);
   border-radius: var(--size-12);
   padding: 2.5em;
+  margin-inline: 1em;
 
   display: grid;
   justify-items: center;
   row-gap: 1em;
+}
+
+@media (min-width: 24em) {
+  .card {
+    min-width: 24em;
+  }
 }
 .card__image {
   width: 5.5em;
@@ -86,6 +93,7 @@ main {
 .card__profile > p {
   color: var(--green);
   margin-top: 0.3em;
+  font-weight: 400;
 }
 
 ul a {
@@ -104,6 +112,7 @@ ul a:hover {
   color: var(--gray-700);
 }
 
+main,
 footer {
   padding-block: 1em;
 }
